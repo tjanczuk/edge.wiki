@@ -17,7 +17,7 @@ var hello = edge.func('fsharp', function() {/*
 
 hello('Node.js', function (error, result) {
     if (error) throw error;
-    console.log(result); // prints 'F# welcomes Node.js'
+    console.log(result); // prints F# welcomes Node.js
 });
 ```
 
