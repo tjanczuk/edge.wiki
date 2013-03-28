@@ -1,3 +1,3 @@
-[[Support for .NET languages other than C#]]
+[[Add support for a .NET language]]
 
 [[Performance]]
