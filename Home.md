@@ -1,3 +1,3 @@
-[[Add support for a .NET language]]
+[[Add support for a CLR language]]
 
 [[Performance]]
