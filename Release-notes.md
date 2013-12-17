@@ -1,3 +1,7 @@
+### New in v0.7.14 (17 December 2013)
+
+* Fixed #95, UTF-8 encoding of unicode characters. 
+
 ### New in v0.7.13 (30 August 2013)
 
 * Fixed #81, managed memory leak when a call from V8 to CLR comepleted synchronously. Changeset d886f0845a530bc0a9934a18e4c6ffe85cab3826.    
