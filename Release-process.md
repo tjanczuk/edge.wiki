@@ -2,7 +2,7 @@ This documents the release process of Edge.js based on [this](https://github.com
 
 ## Prerequisites 
 
-Edge.js has a dependency on [edge-cs](https://github.com/tjanczuk/edge-cs). Follow the release process for edge-cs before releasing Edge.js.  
+Edge.js has a dependency on [edge-cs](https://github.com/tjanczuk/edge-cs). Follow the release process for edge-cs before releasing Edge.js if changes are needed.  
 
 ## Overall build flow
 
@@ -14,6 +14,8 @@ The NuGet package enables:
 * scripting of a specific version of Node.js from .NET Desktop applications, 
 * scripting of .NET Core from Node.js applications. 
 
+**GOTCHA** Whenever changing Node.js version or updating a compiler version, the entry point to start@node function in the shared node.dll may change. The entry point number is baked into `src\double\Edge.js\dotnet\EdgeJs.cs` and must be updated.  
+
 Update version number and description of the NuGet package in `src\double\Edge.js\project.json`. Then:
 
 ```
@@ -23,10 +25,25 @@ build_double.bat 5.9.1
 
 (the last is the version number of Node.js to support). 
 
+## 2. Run CLR->node tests
 
+Build`test\double\double_test\double_test.sln` after updating the Edge.js package with the newly built NuGet package (may need to create a local NuGet source to point the location of the built package), and re-run the tests.
 
-## 2. Build Edge.js native assemblies (edge*native.node) using node-gyp based process  
-## 3. Run all tests (test node->clr and clr->node scripting)  
+## 3. Build Edge.js native assemblies for Windows .NET desktop
+
+Review the list of Node.js versions to build in `tools\buildall.bat`. If the list changes, also create appropriate directory structure in `lib\native` and update version mapping in `lib\edge.js`. 
+
+```
+cd tools
+buildall.bat
+```
+
+## 4. Run node->CLR tests 
+
+```
+tetst\testall.bat
+```
+
 ## 4. Publish the nuget packages  
 ## 5. Update the references to nuget packages in the bootstrap project  
 ## 6. Publish Edge to NPM  
