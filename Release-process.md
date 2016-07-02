@@ -40,8 +40,21 @@ buildall.bat
 
 ## 4. Run node->CLR tests 
 
+**GOTCHA** Since the binaries in `build` now take precedence over the pre-built binaries in `lib\native`, in order to run tests for all node versions and flavors one must make sure `build` does not exist, e.g. with `move build build.bak`.
+
+Test Edge.js desktop and core across all node versions and x86/x64:
+
 ```
 tetst\testall.bat
+```
+
+For good measure also test desktop and core with currently installed node version:
+
+```
+set EDGE_USE_CORECLR=
+npm test
+set EDGE_USE_CORECLR=1
+npm test
 ```
 
 ## 4. Publish the nuget packages  
