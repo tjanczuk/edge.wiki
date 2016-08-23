@@ -14,8 +14,6 @@ The NuGet package enables:
 * scripting of a specific version of Node.js from .NET Desktop applications, 
 * scripting of .NET Core from Node.js applications. 
 
-**GOTCHA** Whenever changing Node.js version or updating a compiler version, the entry point to start@node function in the shared node.dll may change. The entry point number is baked into `src\double\Edge.js\dotnet\EdgeJs.cs` and must be updated.  
-
 Update version number and description of the NuGet package in `src\double\Edge.js\project.json`. Then:
 
 ```
