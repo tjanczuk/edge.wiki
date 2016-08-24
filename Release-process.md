@@ -58,5 +58,13 @@ npm test
 ```
 
 ## 4. Publish the nuget packages  
+
+To [nuget.org](https://www.nuget.org/). 
+
 ## 5. Update the references to nuget packages in the bootstrap project  
+
+Update `lib\bootstrap\project.json` with NuGet package references to Edge.js and Edge.js.CSharp.  
+
 ## 6. Publish Edge to NPM  
+
+Update version in `package.json`, tag the commit, push to Github, and publish to npm.
