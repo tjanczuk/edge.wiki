@@ -46,6 +46,8 @@ Test Edge.js desktop and core across all node versions and x86/x64:
 tetst\testall.bat
 ```
 
+**NOTE** if a new Node.js version had been added in the build, update `testall.bat` with that version before running tests.
+
 For good measure also test desktop and core with currently installed node version:
 
 ```
