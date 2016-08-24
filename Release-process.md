@@ -18,14 +18,14 @@ Update version number and description of the NuGet package in `src\double\Edge.j
 
 ```
 cd tools
-build_double.bat 5.9.1
+build_double.bat 6.4.0
 ```
 
 (the last is the version number of Node.js to support). 
 
 ## 2. Run CLR->node tests
 
-Build`test\double\double_test\double_test.sln` after updating the Edge.js package with the newly built NuGet package (may need to create a local NuGet source to point the location of the built package), and re-run the tests.
+Build`test\double\double_test\double_test.sln` after updating the Edge.js package with the newly built NuGet package (may need to create a local NuGet source to point the location of the built package), and [re-run the tests](https://github.com/tjanczuk/edge#running-tests-of-scripting-nodejs-in-c).
 
 ## 3. Build Edge.js native assemblies for Windows .NET desktop
 
