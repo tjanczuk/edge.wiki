@@ -65,6 +65,10 @@ To [nuget.org](https://www.nuget.org/).
 
 Update `lib\bootstrap\project.json` with NuGet package references to Edge.js and Edge.js.CSharp.  
 
+## 6. Build and run tests on Linux
+
+Make sure `dnvm` and `dotnet` are up to date. Make sure you are running appropriate version of Node (e.g. with `nave`). Then `npm i tjanczuk/edge`, and run Mono and CoreCLR tests with `npm test` and `EDGE_USE_CORECLR=1 npm test`. 
+
 ## 6. Publish Edge to NPM  
 
 Update version in `package.json`, tag the commit, push to Github, and publish to npm.
