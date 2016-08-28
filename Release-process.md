@@ -69,6 +69,10 @@ Update `lib\bootstrap\project.json` with NuGet package references to Edge.js and
 
 Make sure `dnvm` and `dotnet` are up to date. Make sure you are running appropriate version of Node (e.g. with `nave`). Then `npm i tjanczuk/edge`, and run Mono and CoreCLR tests with `npm test` and `EDGE_USE_CORECLR=1 npm test`. 
 
-## 6. Publish Edge to NPM  
+## 7. Publish Edge to NPM  
 
-Update version in `package.json`, tag the commit, push to Github, and publish to npm.
+Update version in `package.json`, update readme, tag the commit, push to Github, and publish to npm.
+
+## 8. Update release notes
+
+Add release notes on GitHub.
