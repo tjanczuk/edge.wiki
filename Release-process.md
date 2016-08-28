@@ -73,6 +73,14 @@ Make sure `dnvm` and `dotnet` are up to date. Make sure you are running appropri
 
 Update version in `package.json`, update readme, tag the commit, push to Github, and publish to npm.
 
-## 8. Update release notes
+## 8. Update and publish Docker image
+
+Update the `./Dockerfile`, build, and publish. There are no rules here, every build required different babysitting so far. 
+
+## 9. Review Linux/Mac build scripts
+
+Make any updates as necessary.
+
+## 10. Update release notes
 
 Add release notes on GitHub.
