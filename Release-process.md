@@ -8,6 +8,16 @@ Edge.js has a dependency on [edge-cs](https://github.com/tjanczuk/edge-cs). Foll
 
 Build is done on Windows since Windows binaries for .NET Desktop are shipping as part of NPM package for Edge.js. Binaries for Mono and/or .NET Core are built at the time edge.js is installed. 
 
+## 0. Prerequisites
+
+Start from a clean slate: 
+
+```
+rmdir /s /q "%USERPROFILE%\.nuget"
+git clone ...
+npm i
+```
+
 ## 1. Build NuGet package for Edge.js
 
 The NuGet package enables:
