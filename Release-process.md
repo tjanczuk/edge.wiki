@@ -52,6 +52,8 @@ buildall.bat
 
 **GOTCHA** Since the binaries in `build` now take precedence over the pre-built binaries in `lib\native`, in order to run tests for all node versions and flavors one must make sure `build` does not exist, e.g. with `move build build.bak`.
 
+Update the reference to Edge.js nuget package in `test\project.json`.
+
 Test Edge.js desktop and core across all node versions and x86/x64:
 
 ```
